@@ -1,0 +1,25 @@
+1. An SVM searches for a boundary with the largest possible margin to the nearest points on both sides.
+
+For a linear decision boundary
+wt x + b = 0
+
+The perpendicular distance of a point (x) from the boundary is:
+
+d = | wt x + b | / || w||
+
+Where:
+- w represents the boundary's weights.
+- x represents a data point.
+- b is the bias.
+- ||w|| is the magnitude of the weight vector.
+
+margin width = 2 / || w|| 
+
+where:
+|| w || = sqrt(sum(w^2)) 
+
+eg w = (3, 4)
+
+|| w || = sqrt(3**2 + 4**2)
+
+

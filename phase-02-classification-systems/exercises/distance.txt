@@ -1,0 +1,9 @@
+Distance is a way of measuring of how close or far apart two data points are.
+
+1. Euclidean distance formula
+
+for 2 points d = | x1 - x2 |
+
+For two points with two features d = sqrt ((x2 - x1)^2+ (y2 - y1)^2)
+
+For multiple features d = sqrt(of sum of all from i to n (ai - bi)^2)

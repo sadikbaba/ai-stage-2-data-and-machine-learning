@@ -1,0 +1,34 @@
+1. Accuracy
+Accuracy means how many predications were correct out of all predications.
+the formula = sum of  correct predictions(TP + TN) over sum of all types (TP + TN + FP + FN)
+Accuracy = (TP + TN) / (TP + TN + FP + FN)
+
+2. Precision
+mens on everything the model predicted as positive, how many were actually positive?
+Precision = TP/(TP + FP)
+
+3. Recall
+means Of everything that was actually positive, how many did the model correctly identify?
+Recall = TP/(TP + FN)
+
+4. F1 score
+means The harmonic mean of precision and recall.
+F1 = 2 * (precision * recall) / (precision + recall)
+
+
+using:
+
+                 Actual positive     Actual negative
+
+pred positive   [40,                   20            ]
+pred negative   [10,                   30            ]
+
+TP = 40
+FP = 20
+FN = 10
+TN = 30
+
+Accuracy = (40 + 30) / (40 + 30 + 20 + 10) = 0.7
+Precision = 40 / (40 + 20) = 0.6666
+Recall =  40 /(40 + 10) = 0.8
+F1 = 2 * (0.6666 * 0.8) / (0.6666 + 0.8) = 0.7272
