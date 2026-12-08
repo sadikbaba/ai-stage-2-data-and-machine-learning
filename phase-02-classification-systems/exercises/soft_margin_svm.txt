@@ -1,0 +1,12 @@
+Soft-Margin SVM Constraint:
+y_i(w^T x_i + b) >= 1 - ξ_i
+
+Where y_i = class label, w = weight vector, x_i = input features, b = bias, ξ_i = slack variable.
+
+1. Slack Variable Formula
+
+ξᵢ = max(0, 1 - yᵢ(wᵀxᵢ + b))
+
+2. Soft-Margin SVM Optimization Objective
+
+minimize (1/2)||w||² + C Σᵢ₌₁ⁿ ξᵢ

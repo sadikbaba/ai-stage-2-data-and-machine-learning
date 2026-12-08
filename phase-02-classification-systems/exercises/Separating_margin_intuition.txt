@@ -4,7 +4,7 @@ For a linear decision boundary
 wt x + b = 0
 
 The perpendicular distance of a point (x) from the boundary is:
-
+margin boundaries
 d = | wt x + b | / || w||
 
 Where:
@@ -23,3 +23,39 @@ eg w = (3, 4)
 || w || = sqrt(3**2 + 4**2)
 
 
+solve this 
+
+data set:
+x = [-6, -3, 3, 6]
+y = [-1, -1, 1, 1]
+
+w = 1/3 b = 0
+1. What is the decision boundary?
+2. What are the two margin boundaries?
+3. Calculate y_if(x_i) for all four points.
+4. Which points are the support vectors?
+5. What is the full margin width?
+
+
+answer:
+
+1. The decision boundary is the line wt x + b = 0. For the given data set
+2. The two margin boundaries are the lines 
+    wt x + b / || w||
+    (1/3)*-6 + 0 / || w|| = -2
+    d = -2/ || w||
+    d = -2/ 1/3
+    d = -6
+
+
+3. for x = -6, y_i = -1
+    f(-6) = wt x + b = 1/3 * -6 = -2
+    y_1(x_1) = (-1)(-2) = 2
+
+
+
+4.  there the answer we get from  solving 1 and 2 which is f(x1) = -2 and y_1f(x_1) = 2 
+
+5. formula =  2 / || w||
+    || w|| = 1/3
+    full margin width = 2 / (1/3) = 6
